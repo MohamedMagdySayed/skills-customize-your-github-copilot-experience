@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "fast-event-stream-analyzer",
+      "title": "Fast Event Stream Analyzer (Sliding Window)",
+      "description": "Compare brute-force and sliding-window algorithms to analyze event streams efficiently.",
+      "path": "assignments/fast-event-stream-analyzer",
+      "dueDate": "2026-08-01",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
